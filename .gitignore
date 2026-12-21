@@ -1,2 +1,10 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables & Secrets (CRITICAL)
 .env
-.venv
+.env.*
+!.env.example
